@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8845E"/>
+      <stop offset="0.52" stop-color="#D96B43"/>
+      <stop offset="1" stop-color="#B84A27"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="53.5" y1="34" x2="53.5" y2="67" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FBE3D3"/>
+      <stop offset="1" stop-color="#F3D2BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bgGrad)"/>
+  <circle cx="24" cy="20" r="36" fill="#FFFBF7" fill-opacity="0.16"/>
+  <g transform="translate(-2 -1) rotate(-7 54 54)">
+    <rect x="25" y="31" width="58" height="49" rx="6" fill="#231B17" fill-opacity="0.16"/>
+    <rect x="24" y="29" width="58" height="49" rx="6" fill="#EFE2D6"/>
+  </g>
+  <g transform="translate(1 1) rotate(3 54 54)">
+    <rect x="25.5" y="31.5" width="59" height="49" rx="6" fill="#231B17" fill-opacity="0.22"/>
+    <rect x="24" y="29" width="59" height="49" rx="6" fill="#FFFBF7"/>
+    <rect x="28" y="34" width="51" height="33" rx="3" fill="url(#skyGrad)"/>
+    <circle cx="65" cy="44" r="7" fill="#E8845E" fill-opacity="0.35"/>
+    <circle cx="65" cy="44" r="4.2" fill="#D96B43"/>
+    <path d="M28,64 C35,54 43,53 51,60 C58,52 68,51 79,61 L79,64 C79,65.66 77.66,67 76,67 H31 C29.34,67 28,65.66 28,64 Z" fill="#7B9B8E"/>
+    <path d="M28,64 C37,57 47,57 56,63 C63,58 71,59 79,64 C79,65.66 77.66,67 76,67 H31 C29.34,67 28,65.66 28,64 Z" fill="#4E6D61"/>
+    <path d="M73,74.2 c-0.9,-0.8 -2.1,-1.8 -2.1,-2.9 c0,-0.8 0.6,-1.4 1.4,-1.4 c0.4,0 0.9,0.2 1.1,0.6 c0.2,-0.4 0.7,-0.6 1.1,-0.6 c0.8,0 1.4,0.6 1.4,1.4 c0,1.1 -1.2,2.1 -2.1,2.9 l-0.4,0.35 z" fill="#D96B43"/>
+  </g>
+</svg>

@@ -3,119 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>담아둘래 개인정보처리방침 | Privacy Policy</title>
+  <title>담아둘래 개인정보처리방침 — 하쿠 스튜디오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../haku-studio-main/styles.css" />
   <style>
-    :root {
-      --bg: #FFFBF7;
-      --card: #F5ECE4;
-      --ink: #231B17;
-      --muted: #53433D;
-      --accent: #D96B43;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.7;
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    header {
-      border-bottom: 2px solid var(--card);
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-    }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 28px;
-      color: var(--accent);
-    }
-    .subtitle {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    .highlight {
-      background: var(--card);
-      border-left: 4px solid var(--accent);
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 28px;
-      font-size: 15px;
-    }
-    h2 {
-      font-size: 18px;
-      margin: 28px 0 10px;
-    }
-    p, li {
-      font-size: 15px;
-      color: var(--muted);
-    }
-    ul { padding-left: 20px; }
-    footer {
-      margin-top: 48px;
-      padding-top: 16px;
-      border-top: 1px solid var(--card);
-      font-size: 13px;
-      color: var(--muted);
-    }
+    .doc-main { padding: 56px 0 80px; }
+    .doc-box { max-width: 800px; margin: 0 auto; background: var(--bg-surface); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 40px 36px; box-shadow: var(--shadow-xs); }
+    .doc-title { margin: 0 0 8px; font-size: 28px; color: var(--text-primary); }
+    .doc-meta { margin: 0 0 24px; font-size: 14px; color: var(--text-tertiary); padding-bottom: 18px; border-bottom: 1px solid var(--border-light); }
+    .doc-highlight { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 8px; margin-bottom: 24px; font-size: 15px; color: var(--text-primary); }
+    .doc-box h2 { margin: 28px 0 10px; font-size: 18px; color: var(--text-primary); }
+    .doc-box p, .doc-box li { font-size: 15px; color: var(--text-secondary); }
+    .doc-box ul { padding-left: 20px; }
+    .doc-box a { color: var(--accent); text-decoration: underline; }
+    .doc-box code { font-family: var(--font-mono); font-size: 13px; background: var(--bg-subtle); padding: 2px 6px; border-radius: 4px; }
+    @media (max-width: 640px) { .doc-box { padding: 28px 20px; } }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>담아둘래 개인정보처리방침</h1>
-      <p class="subtitle">제공자: HAKU Studio · 시행일: 2026년 12월 26일</p>
-    </header>
-
-    <div class="highlight">
-      <strong>핵심 안내:</strong> 담아둘래는 별도의 외부 서버를 운영하지 않습니다. 모든 사진·동영상, 앨범, 닉네임, 태그, 좋아요 및 댓글은 사용자 본인과 초대된 멤버의 <strong>Google 드라이브</strong>에만 저장됩니다.
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../haku-studio-main/index.html">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-text">
+          <span class="brand-name-ko">하쿠 스튜디오</span>
+          <span class="brand-name-en">Haku Studio</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="주 메뉴">
+        <a class="nav-link" href="../haku-studio-main/index.html">스튜디오 홈</a>
+        <a class="nav-link" href="./index.html">담아둘래 소개</a>
+        <a class="nav-link" href="./terms.html">서비스 이용약관</a>
+      </nav>
     </div>
+  </header>
 
-    <h2>1. 수집 및 이용하는 정보</h2>
-    <p>담아둘래는 Google 로그인 및 Google 드라이브 기반 공유 앨범 기능을 제공하기 위해 아래 정보에 접근합니다.</p>
-    <ul>
-      <li><strong>Google 계정 기본 정보(이메일, 이름, 프로필 사진):</strong> 로그인 식별, 그룹 초대 권한 확인, 업로더 및 댓글 작성자 표시에 사용됩니다.</li>
-      <li><strong>Google 드라이브 파일 접근 권한(<code>drive</code>):</strong> 사용자가 선택한 앨범 폴더에 사진·동영상을 업로드하고, 공유된 그룹 폴더의 미디어를 조회·다운로드·이동·삭제하는 데 사용됩니다.</li>
-      <li><strong>Google 드라이브 앱 전용 폴더(<code>drive.appdata</code>):</strong> 닉네임, 숨김 설정 등 개인 앱 설정을 암호화(AES-256-GCM)하여 보관하는 데 사용됩니다.</li>
-    </ul>
+  <main class="doc-main">
+    <div class="container">
+      <article class="doc-box">
+        <h1 class="doc-title">담아둘래 개인정보처리방침</h1>
+        <p class="doc-meta">제공자: 하쿠 스튜디오 (Haku Studio) · 시행일: 2026년 12월 26일</p>
 
-    <h2>2. Google API 서비스 사용자 데이터 정책 준수 (Limited Use)</h2>
-    <p>담아둘래가 Google API를 통해 수신한 정보의 사용 및 타 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</p>
-    <ul>
-      <li>Google 드라이브에 저장된 사진·동영상 및 개인정보는 개발자 서버로 전송되거나 제3자에게 판매·공유되지 않습니다.</li>
-      <li>광고 타겟팅, AI 모델 학습 등 앨범 기능 외의 목적으로 사용자 데이터를 사용하지 않습니다.</li>
-    </ul>
+        <div class="doc-highlight">
+          <strong>핵심 안내:</strong> 담아둘래는 별도의 외부 서버를 운영하지 않습니다. 모든 사진·동영상, 앨범, 닉네임, 태그, 좋아요 및 댓글은 사용자 본인과 초대된 멤버의 <strong>Google 드라이브</strong>에만 저장됩니다.
+        </div>
 
-    <h2>3. 광고 및 인앱 결제</h2>
-    <ul>
-      <li><strong>Google AdMob 배너 광고:</strong> 앱 하단에 표시되는 배너 광고는 Google 드라이브에 업로드된 사진·동영상 및 개인정보와 완전히 분리되어 있으며, 드라이브 데이터를 광고에 전혀 사용하지 않습니다.</li>
-      <li><strong>Google Play 인앱 결제(후원하기):</strong> 결제는 Google Play 결제 시스템을 통해 안전하게 처리되며, 개발자는 카드번호 등 민감한 결제 정보를 직접 수집하거나 저장하지 않습니다.</li>
-    </ul>
+        <h2>1. 수집 및 이용하는 정보</h2>
+        <p>담아둘래는 Google 로그인 및 Google 드라이브 기반 공유 앨범 기능을 제공하기 위해 아래 정보에 접근합니다.</p>
+        <ul>
+          <li><strong>Google 계정 기본 정보(이메일, 이름, 프로필 사진):</strong> 로그인 식별, 그룹 초대 권한 확인, 업로더 및 댓글 작성자 표시에 사용됩니다.</li>
+          <li><strong>Google 드라이브 파일 접근 권한(<code>drive</code>):</strong> 사용자가 선택한 앨범 폴더에 사진·동영상을 업로드하고, 공유된 그룹 폴더의 미디어를 조회·다운로드·이동·삭제하는 데 사용됩니다.</li>
+          <li><strong>Google 드라이브 앱 전용 폴더(<code>drive.appdata</code>):</strong> 닉네임, 숨김 설정 등 개인 앱 설정을 암호화(AES-256-GCM)하여 보관하는 데 사용됩니다.</li>
+        </ul>
 
-    <h2>4. 푸시 알림</h2>
-    <p>새 사진·댓글·좋아요 알림 및 공지·업데이트 알림을 위해 Firebase Cloud Messaging(FCM) 및 기기 내 백그라운드 동기화가 사용될 수 있으며, 사용자는 기기 설정 또는 앱 내 설정 탭에서 언제든지 알림 수신 여부를 변경할 수 있습니다.</p>
+        <h2>2. Google API 서비스 사용자 데이터 정책 준수 (Limited Use)</h2>
+        <p>담아둘래가 Google API를 통해 수신한 정보의 사용 및 타 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</p>
+        <ul>
+          <li>Google 드라이브에 저장된 사진·동영상 및 개인정보는 개발자 서버로 전송되거나 제3자에게 판매·공유되지 않습니다.</li>
+          <li>광고 타겟팅, AI 모델 학습 등 앨범 기능 외의 목적으로 사용자 데이터를 사용하지 않습니다.</li>
+        </ul>
 
-    <h2>5. 데이터 보관 및 삭제(권한 철회)</h2>
-    <ul>
-      <li>앱에 캐시된 목록과 활동 로그는 기기 내부에만 저장되며 앱 삭제 시 함께 제거됩니다.</li>
-      <li>사용자는 언제든지 <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">Google 계정 연결 관리</a>에서 담아둘래의 접근 권한을 철회할 수 있으며, 내 Google 드라이브의 <code>담아둘래</code> 폴더를 직접 삭제하여 모든 데이터를 영구 삭제할 수 있습니다.</li>
-    </ul>
+        <h2>3. 광고 및 인앱 결제</h2>
+        <ul>
+          <li><strong>Google AdMob 배너 광고:</strong> 앱 하단에 표시되는 배너 광고는 Google 드라이브에 업로드된 사진·동영상 및 개인정보와 완전히 분리되어 있으며, 드라이브 데이터를 광고에 전혀 사용하지 않습니다.</li>
+          <li><strong>Google Play 인앱 결제(후원하기):</strong> 결제는 Google Play 결제 시스템을 통해 안전하게 처리되며, 개발자는 카드번호 등 민감한 결제 정보를 직접 수집하거나 저장하지 않습니다.</li>
+        </ul>
 
-    <h2>6. 문의처</h2>
-    <p>개인정보처리방침에 관한 문의는 아래로 연락해 주세요.<br />
-      <strong>개발사:</strong> HAKU Studio<br />
-      <strong>이메일:</strong> hakustudio@naver.com
-    </p>
+        <h2>4. 푸시 알림</h2>
+        <p>새 사진·댓글·좋아요 알림 및 공지·업데이트 알림을 위해 Firebase Cloud Messaging(FCM) 및 기기 내 백그라운드 동기화가 사용될 수 있으며, 사용자는 기기 설정 또는 앱 내 설정 탭에서 언제든지 알림 수신 여부를 변경할 수 있습니다.</p>
 
-    <footer>
-      &copy; 2026 HAKU Studio. All rights reserved.
-    </footer>
-  </div>
+        <h2>5. 데이터 보관 및 삭제(권한 철회)</h2>
+        <ul>
+          <li>앱에 캐시된 목록과 활동 로그는 기기 내부에만 저장되며 앱 삭제 시 함께 제거됩니다.</li>
+          <li>사용자는 언제든지 <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">Google 계정 연결 관리</a>에서 담아둘래의 접근 권한을 철회할 수 있으며, 내 Google 드라이브의 <code>담아둘래</code> 폴더를 직접 삭제하여 모든 데이터를 영구 삭제할 수 있습니다.</li>
+        </ul>
+
+        <h2>6. 문의처</h2>
+        <p>개인정보처리방침에 관한 문의는 아래로 연락해 주세요.<br />
+          <strong>개발사:</strong> 하쿠 스튜디오 (Haku Studio)<br />
+          <strong>이메일:</strong> <a href="mailto:hakustudio@naver.com">hakustudio@naver.com</a>
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-business">
+        <span>상호명: 하쿠 스튜디오 (Haku Studio)</span>
+        <span>대표자: 여지환</span>
+        <span>사업자등록번호: 372-02-04088</span>
+        <span>이메일: hakustudio@naver.com</span>
+      </div>
+      <p class="footer-copy">© 2026 하쿠 스튜디오 (Haku Studio). All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
